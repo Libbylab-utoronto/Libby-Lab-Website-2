@@ -24,8 +24,6 @@ Meet our growing team:
 
 
 ## Past Members
-
-- **Emily Mitchell** - University of Toronto, Molecular Genetics Graduate Program - rotation student
 - **Shashwati Sanjay** - University of Toronto, Molecular Genetics Graduate Program - rotation student
 - **Shuya Li** - University of Toronto, Molecular Genetics Graduate Program - rotation student
 
